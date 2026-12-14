@@ -1,0 +1,14 @@
+# Foundry
+cache/
+out/
+broadcast/
+lib/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Misc
+.DS_Store
+*.zip
